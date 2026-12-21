@@ -92,5 +92,5 @@ This was an internal project at a financial institution. Code and data are confi
 
 AI Engineer building end-to-end GenAI applications with Python, LLMs, RAG and LangGraph. Open to AI Engineer, ML Engineer and Data Scientist roles.
 
-- LinkedIn: <your-linkedin-url>
-- Email: <your-email>
+- LinkedIn: <https://www.linkedin.com/in/chemurulasya/>
+- Email: <lasya.engineer@gmail.com>
